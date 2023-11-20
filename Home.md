@@ -2,6 +2,15 @@ Welcome to the infinigen wiki!
 
 ### Commonly used commands
 
+Hello world submit as a job
+
+under `worldgen`
+
+```bash
+python -m tools.manage_datagen_jobs --output_folder outputs/hello_world_job --num_scenes 1 --specific_seed 0 \
+--configs desert.gin simple.gin --pipeline_config local_128GB monocular blender_gt --pipeline_overrides LocalScheduleHandler.use_gpu=True
+```
+
 ```bash
 
 python -m tools.manage_datagen_jobs --output_folder outputs/my_videos --num_scenes 2  --pipeline_config monocular_video cuda_te
